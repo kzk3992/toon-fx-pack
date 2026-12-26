@@ -1,0 +1,442 @@
+{
+ "fire_burst": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 65,
+  "pictures_a_second": 53.3,
+  "rows": 8,
+  "title": "火の玉がはじける"
+ },
+ "explosion": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 66,
+  "pictures_a_second": 41.0,
+  "rows": 8,
+  "title": "大ばくはつ"
+ },
+ "fire_pillar": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 67,
+  "pictures_a_second": 35.6,
+  "rows": 8,
+  "title": "火ばしら"
+ },
+ "campfire": {
+  "columns": 8,
+  "goes_on": true,
+  "number": 68,
+  "pictures_a_second": 16.0,
+  "rows": 8,
+  "title": "たき火"
+ },
+ "embers": {
+  "columns": 8,
+  "goes_on": true,
+  "number": 69,
+  "pictures_a_second": 16.0,
+  "rows": 8,
+  "title": "舞いあがる火の粉"
+ },
+ "water_column": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 70,
+  "pictures_a_second": 32.8,
+  "rows": 8,
+  "title": "ふき上がる水"
+ },
+ "bubbles": {
+  "columns": 8,
+  "goes_on": true,
+  "number": 71,
+  "pictures_a_second": 16.0,
+  "rows": 8,
+  "title": "シャボン玉"
+ },
+ "ripples": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 72,
+  "pictures_a_second": 42.7,
+  "rows": 8,
+  "title": "水面の波紋"
+ },
+ "ice_spikes": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 73,
+  "pictures_a_second": 33.3,
+  "rows": 8,
+  "title": "つき出す氷"
+ },
+ "ice_break": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 74,
+  "pictures_a_second": 49.2,
+  "rows": 8,
+  "title": "氷がくだける"
+ },
+ "snowfall": {
+  "columns": 8,
+  "goes_on": true,
+  "number": 75,
+  "pictures_a_second": 16.0,
+  "rows": 8,
+  "title": "ゆき"
+ },
+ "bolt": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 76,
+  "pictures_a_second": 47.1,
+  "rows": 8,
+  "title": "落雷"
+ },
+ "spark_hit": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 77,
+  "pictures_a_second": 101.6,
+  "rows": 8,
+  "title": "電気がはじける"
+ },
+ "static_charge": {
+  "columns": 8,
+  "goes_on": true,
+  "number": 78,
+  "pictures_a_second": 16.0,
+  "rows": 8,
+  "title": "びりびり帯電"
+ },
+ "tornado": {
+  "columns": 8,
+  "goes_on": true,
+  "number": 79,
+  "pictures_a_second": 16.0,
+  "rows": 8,
+  "title": "たつまき"
+ },
+ "rock_burst": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 80,
+  "pictures_a_second": 42.7,
+  "rows": 8,
+  "title": "岩がはじける"
+ },
+ "ground_crack": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 81,
+  "pictures_a_second": 33.7,
+  "rows": 8,
+  "title": "地割れ"
+ },
+ "slash": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 82,
+  "pictures_a_second": 110.3,
+  "rows": 8,
+  "title": "ひと振り"
+ },
+ "slash_cross": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 83,
+  "pictures_a_second": 84.2,
+  "rows": 8,
+  "title": "十字斬り"
+ },
+ "slash_spin": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 84,
+  "pictures_a_second": 98.5,
+  "rows": 8,
+  "title": "回転斬り"
+ },
+ "thrust": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 85,
+  "pictures_a_second": 133.3,
+  "rows": 8,
+  "title": "突き"
+ },
+ "hit_light": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 86,
+  "pictures_a_second": 177.8,
+  "rows": 8,
+  "title": "軽くヒット"
+ },
+ "hit_heavy": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 87,
+  "pictures_a_second": 80.0,
+  "rows": 8,
+  "title": "重くヒット"
+ },
+ "guard": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 88,
+  "pictures_a_second": 91.4,
+  "rows": 8,
+  "title": "たてで受ける"
+ },
+ "parry": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 89,
+  "pictures_a_second": 106.7,
+  "rows": 8,
+  "title": "はじき返す"
+ },
+ "magic_circle": {
+  "columns": 8,
+  "goes_on": true,
+  "number": 90,
+  "pictures_a_second": 16.0,
+  "rows": 8,
+  "title": "魔法陣"
+ },
+ "summon": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 91,
+  "pictures_a_second": 33.7,
+  "rows": 8,
+  "title": "よび出す"
+ },
+ "heal": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 92,
+  "pictures_a_second": 35.6,
+  "rows": 8,
+  "title": "回復"
+ },
+ "barrier": {
+  "columns": 8,
+  "goes_on": true,
+  "number": 93,
+  "pictures_a_second": 16.0,
+  "rows": 8,
+  "title": "まもりの結界"
+ },
+ "curse": {
+  "columns": 8,
+  "goes_on": true,
+  "number": 94,
+  "pictures_a_second": 16.0,
+  "rows": 8,
+  "title": "のろい"
+ },
+ "charge_up": {
+  "columns": 8,
+  "goes_on": true,
+  "number": 95,
+  "pictures_a_second": 16.0,
+  "rows": 8,
+  "title": "力をためる"
+ },
+ "teleport": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 96,
+  "pictures_a_second": 55.7,
+  "rows": 8,
+  "title": "しゅんかん移動"
+ },
+ "time_stop": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 97,
+  "pictures_a_second": 37.6,
+  "rows": 8,
+  "title": "時間を止める"
+ },
+ "power_up": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 98,
+  "pictures_a_second": 45.7,
+  "rows": 8,
+  "title": "力があがる"
+ },
+ "speed_up": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 99,
+  "pictures_a_second": 53.3,
+  "rows": 8,
+  "title": "速さがあがる"
+ },
+ "poison": {
+  "columns": 8,
+  "goes_on": true,
+  "number": 100,
+  "pictures_a_second": 16.0,
+  "rows": 8,
+  "title": "どく"
+ },
+ "stun": {
+  "columns": 8,
+  "goes_on": true,
+  "number": 101,
+  "pictures_a_second": 16.0,
+  "rows": 8,
+  "title": "目がまわる"
+ },
+ "burning": {
+  "columns": 8,
+  "goes_on": true,
+  "number": 102,
+  "pictures_a_second": 16.0,
+  "rows": 8,
+  "title": "もえている"
+ },
+ "frozen": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 103,
+  "pictures_a_second": 30.5,
+  "rows": 8,
+  "title": "こおりつく"
+ },
+ "coins": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 104,
+  "pictures_a_second": 35.6,
+  "rows": 8,
+  "title": "コインがとび出す"
+ },
+ "gem_get": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 105,
+  "pictures_a_second": 40.0,
+  "rows": 8,
+  "title": "宝石を手に入れた"
+ },
+ "chest_open": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 106,
+  "pictures_a_second": 32.0,
+  "rows": 8,
+  "title": "宝箱がひらく"
+ },
+ "key_get": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 107,
+  "pictures_a_second": 42.7,
+  "rows": 8,
+  "title": "かぎを手に入れた"
+ },
+ "crown": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 108,
+  "pictures_a_second": 32.8,
+  "rows": 8,
+  "title": "一等賞のかんむり"
+ },
+ "jet": {
+  "columns": 8,
+  "goes_on": true,
+  "number": 109,
+  "pictures_a_second": 16.0,
+  "rows": 8,
+  "title": "ジェット噴射"
+ },
+ "portal": {
+  "columns": 8,
+  "goes_on": true,
+  "number": 110,
+  "pictures_a_second": 16.0,
+  "rows": 8,
+  "title": "ポータル"
+ },
+ "scan": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 111,
+  "pictures_a_second": 40.0,
+  "rows": 8,
+  "title": "スキャン"
+ },
+ "lock_on": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 112,
+  "pictures_a_second": 42.7,
+  "rows": 8,
+  "title": "ロックオン"
+ },
+ "gears": {
+  "columns": 8,
+  "goes_on": true,
+  "number": 113,
+  "pictures_a_second": 16.0,
+  "rows": 8,
+  "title": "歯車がまわる"
+ },
+ "laser_hit": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 114,
+  "pictures_a_second": 58.2,
+  "rows": 8,
+  "title": "レーザーが当たる"
+ },
+ "fireworks": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 115,
+  "pictures_a_second": 33.7,
+  "rows": 8,
+  "title": "うち上げ花火"
+ },
+ "confetti": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 116,
+  "pictures_a_second": 27.8,
+  "rows": 8,
+  "title": "クラッカー"
+ },
+ "butterflies": {
+  "columns": 8,
+  "goes_on": true,
+  "number": 117,
+  "pictures_a_second": 16.0,
+  "rows": 8,
+  "title": "ちょうちょ"
+ },
+ "rainbow": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 118,
+  "pictures_a_second": 24.6,
+  "rows": 8,
+  "title": "にじ"
+ },
+ "shooting_star": {
+  "columns": 8,
+  "goes_on": false,
+  "number": 119,
+  "pictures_a_second": 40.0,
+  "rows": 8,
+  "title": "ながれ星"
+ }
+}
